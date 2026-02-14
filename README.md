@@ -1,93 +1,116 @@
-# violet_git_training
+# Git & GitLab Mastery - Training Materials
 
+> A comprehensive training curriculum for freelance developers on mastering Git version control and GitLab collaboration workflows.
 
+[![Training Duration](https://img.shields.io/badge/Duration-4%20Hours-blue)](.)
+[![Tracks](https://img.shields.io/badge/Tracks-3-green)](.)
+[![Exercises](https://img.shields.io/badge/Exercises-15+-orange)](.)
 
-## Getting started
+---
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## 🎯 Overview
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+This repository contains complete training materials for teaching developers professional Git and GitLab workflows. The curriculum is designed for three distinct tracks with domain-specific examples:
 
-## Add your files
+| Track | Focus Areas |
+|-------|-------------|
+| 🔵 **Mobile (Flutter)** | Feature branches, release management, CI/CD for mobile |
+| 🟢 **Full Stack** | Monorepo strategies, microservices branching, deployment pipelines |
+| 🟠 **Data Analysis** | Notebook versioning, data pipeline workflows, experiment tracking |
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+## 📚 Materials Included
+
+| File | Description |
+|------|-------------|
+| `00_session_agenda.md` | Complete session schedule and learning objectives |
+| `01_git_fundamentals.md` | Core Git concepts with visual explanations |
+| `02_branching_strategies.md` | GitFlow, GitHub Flow, and trunk-based development |
+| `03_gitlab_workflow.md` | Complete GitLab collaboration guide |
+| `04_merge_requests.md` | Professional MR workflow and code review |
+| `05_cicd_basics.md` | Introduction to CI/CD with GitLab |
+| `06_exercises_flutter.md` | Flutter-specific hands-on exercises |
+| `07_exercises_fullstack.md` | Full Stack hands-on exercises |
+| `08_exercises_data_analysis.md` | Data Analysis hands-on exercises |
+| `09_git_cheatsheet.md` | Quick reference command guide |
+| `10_troubleshooting.md` | Common issues and solutions |
+| `11_best_practices.md` | Professional Git workflow standards |
+
+## 🕐 Session Structure
 
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/manafahmad/violet_git_training.git
-git branch -M main
-git push -uf origin main
+Hour 1: Git Fundamentals
+├── Version Control Concepts
+├── Repository Setup & Configuration
+├── Basic Commands (add, commit, push, pull)
+└── Exercise: First Repository
+
+Hour 2: Branching & Merging
+├── Branch Strategies (GitFlow, GitHub Flow)
+├── Merging vs Rebasing
+├── Conflict Resolution
+└── Exercise: Feature Development
+
+Hour 3: GitLab Collaboration
+├── Merge Requests Workflow
+├── Code Review Best Practices
+├── Issues & Project Management
+└── Exercise: Team Collaboration
+
+Hour 4: Advanced Workflows
+├── CI/CD Basics
+├── Release Management
+├── Track-Specific Patterns
+└── Exercise: Complete Workflow
 ```
 
-## Integrate with your tools
+## 🎓 Learning Outcomes
 
-* [Set up project integrations](https://gitlab.com/manafahmad/violet_git_training/-/settings/integrations)
+By the end of this training, participants will be able to:
 
-## Collaborate with your team
+- ✅ Initialize and configure Git repositories professionally
+- ✅ Create and manage branches following industry standards
+- ✅ Resolve merge conflicts confidently
+- ✅ Create effective merge requests with proper descriptions
+- ✅ Conduct and respond to code reviews
+- ✅ Use GitLab issues for project management
+- ✅ Understand CI/CD pipeline basics
+- ✅ Apply domain-specific Git workflows
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+## 🛠 Prerequisites
 
-## Test and Deploy
+### All Participants
+- Git installed and configured
+- GitLab account with SSH key setup
+- Terminal/command line basics
+- Code editor (VS Code recommended)
 
-Use the built-in continuous integration in GitLab.
+### Track-Specific
+| Flutter | Full Stack | Data Analysis |
+|---------|------------|---------------|
+| Flutter project | Node.js/React project | Python project |
+| Android Studio/VS Code | VS Code | Jupyter Notebook |
+| Basic Dart knowledge | Basic JS/TS knowledge | Basic Python knowledge |
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+## 📖 How to Use
 
-***
+### For Instructors
+1. Review `00_session_agenda.md` for timing and flow
+2. Use code examples from each module for live demos
+3. Assign exercises progressively
+4. Encourage pair programming during exercises
 
-# Editing this README
+### For Self-Study
+1. Follow modules in order (01 → 11)
+2. Complete all exercises in your track
+3. Use `09_git_cheatsheet.md` as quick reference
+4. Practice with real projects
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## ✍️ Author
 
-## Suggestions for a good README
+**Eng. Manaf Alahmad**
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+Training Date: February 2026
 
-## Name
-Choose a self-explaining name for your project.
+---
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+> *"Good version control is the foundation of professional software development."*
