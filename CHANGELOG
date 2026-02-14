@@ -1,0 +1,42 @@
+# Changelog
+
+All notable changes to this training curriculum will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [1.0.0] - 2026-02-15
+
+### Added
+- Initial release of AI in Development training materials
+- Complete 4-hour curriculum for three tracks:
+  - Mobile (Flutter)
+  - Full Stack (Node.js/React)
+  - Data Analysis (Python)
+- Comprehensive lecture notes covering AI fundamentals and prompt engineering
+- 47-slide presentation deck
+- 12+ hands-on exercises across all tracks
+- Assessment rubrics and quiz materials
+- Instructor guide with facilitation tips
+- Prompt templates library
+- Windsurf advanced features guide (Rules, Skills, Workflows, MCP)
+
+### Features
+- CLEAR framework for prompt engineering
+- Track-specific best practices
+- Real-world coding exercises
+- Certificate of completion template
+
+---
+
+## Future Plans
+
+### [1.1.0] - Planned
+- Additional exercises for advanced topics
+- Video walkthroughs for key demonstrations
+- Updated content for latest Windsurf features
+- Multi-language support
+
+### [1.2.0] - Planned
+- Interactive assessment platform
+- Community-contributed prompt patterns
+- Integration with CI/CD workflows
